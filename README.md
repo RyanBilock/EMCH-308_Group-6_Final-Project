@@ -64,6 +64,14 @@ With extra setups the sheet does not model (second drill size, flipping between 
 
 **Open items:** confirm the sawn notches with MTC · optional: mesh-convergence job. (The warning-free rerun `Stock1_RevC_v2` is done: Nov 8, 2026, 0 warnings, FoS 1.770, within 0.1 % of v1.)
 
+## Physical test (Dec 3, 2026)
+
+Rev C was tested in three-point bending on the Instron frame with live DIC. Measured weight **0.885 lb**. Measured FoS **1.76** (0.02 in offset load 8,797 lbf) vs. Abaqus **1.77** (8,850 lbf). Peak load **10,637 lbf** (data file `Class_2_9.csv`, Specimen 9). The failure was ductile: the top flange crushed at the load pad and the web crippled between the inner holes, with no fracture. Actual MTC manufacturing cost: **$285.10** (printed cost sheet). Videos, before/after photos and the test data are in [`testing/`](testing/); the final report is in [`report/`](report/).
+
+![Rev C FE vs. test](results/final_design/RevC_FE_vs_Test_LoadDisp.png)
+
+![Tested Rev C beam](testing/photos/post_test/EMCH308_Team6_RevC_AfterTest_04_Side_CrushedWebHoles.jpg)
+
 ## Previous design: Rev B (Stock 1 drilled v2, superseded)
 
 The last fully analysed design. All its files are in [`Old_Designs/RevB_Stock1_Drilled_v2/`](Old_Designs/RevB_Stock1_Drilled_v2/).
@@ -116,7 +124,8 @@ The last fully analysed design. All its files are in [`Old_Designs/RevB_Stock1_D
 │   └── old_designs/RevB/       Rev B STEP, manufacturing drawing (2 sheets), creo/ part, drawings/ (design sheet,
 │                               hole layout, GD&T version)
 ├── cost/                       ProjectCostSheet_RevC_Stock1_v2.xlsx (current) · old_designs/ (Rev B)
-├── report/                     Final report (to come)
+├── report/                     Final report (Word and PDF) and drafts
+├── testing/                    Dec 3, 2026 physical test: videos, before/after photos, extracted test data
 ├── Blackboard Files/           Course documents: project statement, rubric, guide, blank cost sheet
 └── Organize_Project_v5.ps1     Brings a local copy into this layout (PowerShell; no Python, Abaqus or git needed)
 ```
