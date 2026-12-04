@@ -65,3 +65,7 @@ With setups the sheet does not model (second drill size, flipping between flange
 | | `Stock1_RevC_v1_geometry.txt` | CAD volumes and mesh settings read by the FoS script | `abaqus/final_design/job/` |
 | | `Stock1_RevC_v1.odb` · `Stock1_RevC_v2.odb` | Results, 519 MB each: **local copies only** (too large for the free Git LFS quota); v1 here and in `abaqus/final_design/job/`, v2 only in `abaqus/final_design/job_v2/`; regenerate from the `.inp` | `abaqus/final_design/job/` · `job_v2/` |
 | `CAD/` | `USC06_MTC06_IBeam_RevC.step` | 3D model for MTC (inches) | `cad/` |
+
+## Physical test
+
+Tested Dec 3, 2026: 0.885 lb, peak ≈ 10.9 kip, ductile local crippling at the load pad. Photos and notes: [`Testing/`](Testing/) (originals and videos in [`testing/`](../testing/)).
