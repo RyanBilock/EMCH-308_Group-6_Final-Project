@@ -68,4 +68,4 @@ With setups the sheet does not model (second drill size, flipping between flange
 
 ## Physical test
 
-Tested Dec 3, 2026: 0.885 lb, peak ≈ 10.9 kip, ductile local crippling at the load pad. Photos and notes: [`Testing/`](Testing/) (originals and videos in [`testing/`](../testing/)).
+Tested Dec 3, 2026: 0.885 lb, FoS 1.76 (Abaqus 1.77), peak 10,637 lbf, ductile local crippling at the load pad. Photos and notes: [`Testing/`](Testing/) (originals and videos in [`testing/`](../testing/)).

@@ -27,7 +27,7 @@
 - **Full-field measurement:** **VIC-2D** (Correlated Solutions) DIC running in real-time mode on a speckle-painted web face. Images used: reference `ref_0.tif`, current `cur_0.tif`. Contour variables shown during the test:
   - **V [mm]**: vertical displacement (start and end of the test)
   - **eyy [1] – Lagrange**: vertical normal strain (middle of the test)
-- **Specimen:** I-beam with **four web lightening holes** (two inner holes sitting higher, two outer holes lower in the DIC view) and the flanges intact at the roller contact points. This matches the **Rev C** design (Stock 1, AA I 3 × 2.03, 6061-T6, length 8.2 in, measured weight **0.885 lb**).
+- **Specimen:** I-beam with **four web lightening holes** (two inner holes sitting higher, two outer holes lower in the DIC view) and the flanges intact at the roller contact points. This matches the **Rev C** design (Stock 1, AA I 3 × 2.03, 6061-T6, length 8.40 in, measured weight **0.885 lb**).
 
 ---
 
