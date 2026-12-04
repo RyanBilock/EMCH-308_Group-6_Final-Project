@@ -54,12 +54,13 @@ With setups the sheet does not model (second drill size, flipping between flange
 | | `make_RevC_drawing_v1.py` · `make_RevC_design_sheet_v2.py` | Generate the manufacturing drawing and the design sheet | `cad/drawings/source/` |
 | | `plot_FOS_RevC_v2.py` | Redraws the FoS plot from the v2 CSV, with the v1 curve overlaid (plain Python) | `abaqus/python/tools/` |
 | | `make_RevC_concept_v2.py` | Draws the concept sheet and recomputes weight, cost, stresses | `cad/drawings/source/` |
-| `Results/` | `FOS_Stock1_RevC_v2.txt` / `_LoadDisp.csv` | **Reported run:** FoS, weight, cost, solver messages (0 warnings), v1 comparison, accuracy checks; load–displacement data |
+| `Results/` | `FOS_Stock1_RevC_v2.txt` / `_LoadDisp.csv` | **Reported run:** FoS, weight, cost, solver messages (0 warnings), v1 comparison, accuracy checks; load–displacement data | `results/final_design/` |
 | | `FOS_Stock1_RevC_v1.txt` / `_LoadDisp.csv` | Nov 3 run (7 warnings), kept for comparison | `results/final_design/` |
-| | `Stock1_RevC_v2_LoadDisp.png` | Load–displacement plot: v2 curve with v1 overlaid, offset line, crossing, 5,000 / 6,250 lbf levels |
+| | `Stock1_RevC_v2_LoadDisp.png` | Load–displacement plot: v2 curve with v1 overlaid, offset line, crossing, 5,000 / 6,250 lbf levels | `results/final_design/` |
 | | `Stock1_RevC_v1_LoadDisp.png` | Nov 3 plot | `results/final_design/` |
 | | `Design_Comparison.png` | Abaqus curves of the earlier designs | `results/` |
-| `Abaqus/` | `Stock1_RevC_v1.cae` / `.jnl` | Rev C Abaqus model | `abaqus/final_design/` |
+| `Abaqus/` | `Stock1_RevC_v2.cae` / `.jnl` | **Reported model** (v1 with closed support contacts and a 0.1 % first increment; no job attached) | `abaqus/final_design/` |
+| | `Stock1_RevC_v1.cae` / `.jnl` | Nov 3 Rev C model | `abaqus/final_design/` |
 | `Abaqus/job_v2/` | `Stock1_RevC_v2.cae` / `.inp` / `.jnl` / `_geometry.txt` | **Reported run** (warning-free): model with its job; input file | `abaqus/final_design/job_v2/` |
 | `Abaqus/job/` | `Stock1_RevC_v1.cae` / `.inp` / `.jnl` | Nov 3 run: model with its job; input file | `abaqus/final_design/job/` |
 | | `Stock1_RevC_v1_geometry.txt` | CAD volumes and mesh settings read by the FoS script | `abaqus/final_design/job/` |

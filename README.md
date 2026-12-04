@@ -118,7 +118,6 @@ The last fully analysed design. All its files are in [`Old_Designs/RevB_Stock1_D
 ├── cost/                       ProjectCostSheet_RevC_Stock1_v2.xlsx (current) · old_designs/ (Rev B)
 ├── report/                     Final report (to come)
 ├── Blackboard Files/           Course documents: project statement, rubric, guide, blank cost sheet
-├── Organize_Project_v4.py      One-time script that tidied the project drive into the first layout
 └── Organize_Project_v5.ps1     Brings a local copy into this layout (PowerShell; no Python, Abaqus or git needed)
 ```
 
