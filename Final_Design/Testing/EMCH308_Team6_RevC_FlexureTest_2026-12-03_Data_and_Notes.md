@@ -8,8 +8,8 @@
 
 | File | Length | What it shows |
 |---|---|---|
-| `_RUJNJQ8.mp4` (repo: `videos/RevC_Test_2026-12-03_Instron_View.mp4`) | 2 min 51 s (170.9 s), 1280×720 | Wide shot of the Instron load frame and the beam in the fixture. The monitor is visible at the right edge. Starts about 3 s after the test begins. |
-| `_RH3VLOO.mp4` (repo: `videos/RevC_Test_2026-12-03_Bluehill_DIC_Screen.mp4`) | 2 min 54 s (173.8 s), 1280×720 | Close-up of the control PC monitor: Bluehill Universal on the left (live readouts and graphs), VIC-2D digital image correlation (DIC) on the right. This is the main data source. |
+| `_RUJNJQ8.mp4` (repo: `videos/EMCH308_Team6_RevC_FlexureTest_2026-12-03_Video_LoadFrame.mp4`) | 2 min 51 s (170.9 s), 1280×720 | Wide shot of the Instron load frame and the beam in the fixture. The monitor is visible at the right edge. Starts about 3 s after the test begins. |
+| `_RH3VLOO.mp4` (repo: `videos/EMCH308_Team6_RevC_FlexureTest_2026-12-03_Video_Bluehill_DIC_Screen.mp4`) | 2 min 54 s (173.8 s), 1280×720 | Close-up of the control PC monitor: Bluehill Universal on the left (live readouts and graphs), VIC-2D digital image correlation (DIC) on the right. This is the main data source. |
 
 **Audio:** Room-microphone lab talk with machine noise. No usable verbatim transcript could be made (the offline speech recognizer available was too inaccurate). Fragments that line up with the on-screen events: the operator mentions the test continuing **at a faster rate** after the pause, a **load limit**, the force being "around eleven thousand pounds," and **strain**. Don't quote the audio in the report.
 
@@ -188,7 +188,7 @@ where $F_{\max}$ is the peak force [lbf] and $W$ is the beam weight [lb].
 
 ---
 
-## 9. Physical observations (Instron wide shot, `_RUJNJQ8.mp4` (repo: `videos/RevC_Test_2026-12-03_Instron_View.mp4`))
+## 9. Physical observations (Instron wide shot, `_RUJNJQ8.mp4` (repo: `videos/EMCH308_Team6_RevC_FlexureTest_2026-12-03_Video_LoadFrame.mp4`))
 
 - Beam is mounted on the lower fixture, with the speckled web facing the DIC camera on its tripod (right of frame).
 - Early frames: beam straight, holes circular.
@@ -228,4 +228,4 @@ where $F_{\max}$ is the peak force [lbf] and $W$ is the beam weight [lb].
 
 ---
 
-*Extracted 2026-12-04 from `_RUJNJQ8.mp4` (repo: `videos/RevC_Test_2026-12-03_Instron_View.mp4`) and `_RH3VLOO.mp4`. On-screen values read visually; small reading errors (±1 in the last digit) are possible.*
+*Extracted 2026-12-04 from `_RUJNJQ8.mp4` (repo: `videos/EMCH308_Team6_RevC_FlexureTest_2026-12-03_Video_LoadFrame.mp4`) and `_RH3VLOO.mp4`. On-screen values read visually; small reading errors (±1 in the last digit) are possible.*

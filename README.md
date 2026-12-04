@@ -68,7 +68,7 @@ With extra setups the sheet does not model (second drill size, flipping between 
 
 Rev C was tested in three-point bending on the Instron frame with live DIC. Measured weight **0.885 lb**. Peak load **≈ 10.9 kip**, above the Abaqus offset load of 8,850 lbf. The failure was ductile: the top flange crushed at the load pad and the web crippled between the inner holes, with no fracture. Actual MTC manufacturing cost: **$285.10** (printed cost sheet). Videos, before/after photos and the extracted test data are in [`testing/`](testing/).
 
-![Tested Rev C beam](testing/photos/post_test/RevC_PostTest_4_Side_Crushed_Web_Holes.jpg)
+![Tested Rev C beam](testing/photos/post_test/EMCH308_Team6_RevC_AfterTest_04_Side_CrushedWebHoles.jpg)
 
 ## Previous design: Rev B (Stock 1 drilled v2, superseded)
 
